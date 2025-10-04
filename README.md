@@ -14,6 +14,11 @@ This project showcases how to build an interactive **ReAct chatbot** with memory
 
 ---
 
+## ✨ Coba Yuk
+https://demo-app-chatbot-asdemlrfo9dka3bccnuumk.streamlit.app/
+
+---
+
 ## 📦 Installation
 
 Clone the repository and install the dependencies:
@@ -29,3 +34,4 @@ venv\Scripts\activate      # (Windows)
 
 # Install dependencies
 pip install -r requirements.txt
+
