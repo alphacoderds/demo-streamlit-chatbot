@@ -19,7 +19,7 @@ This project showcases how to build an interactive **ReAct chatbot** with memory
 Clone the repository and install the dependencies:
 
 ```bash
-git clone https://github.com/your-username/demo-streamlit-chatbot.git
+git clone https://github.com/alphacoderds/demo-streamlit-chatbot.git
 cd demo-streamlit-chatbot
 
 # Create virtual environment (recommended)
